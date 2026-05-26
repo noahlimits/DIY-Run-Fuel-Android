@@ -1,0 +1,6 @@
+{
+  "name": "DIY Run Fuel",
+  "description": "Calculate dry ingredient weights, fluid volumes, and custom ratios of glucose and fructose for DIY run fuel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
